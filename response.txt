@@ -1,0 +1,29 @@
+{
+  "id": "oAgrrpJ-4Yz4kd-97cff5527a27c988",
+  "object": "chat.completion",
+  "created": 1757518142,
+  "model": "OpenAI/gpt-oss-20B",
+  "metadata": {
+    "weight_version": "default"
+  },
+  "prompt": [],
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Once upon a time, in a village that sat snug between two emerald hills, the people believed that the very ground beneath their feet hummed with the memory of every wish ever spoken. The elders spoke of a hidden glade, a place where the wind carried the scent of forgotten dreams, and where, if one listened closely, could hear the echo of a future yet to be born.\n\nIt was in this village that young Mira found herself standing beside the river that wound its silver finger through the valley. Her grandmother had told her stories of the glade, but Mira had never seen it. She had a peculiar habit of tying bright ribbons to the branches of every tree she passed, hoping they would catch a glimpse of something extraordinary.\n\nOne crisp autumn afternoon, as the sun painted the rooftops gold, Mira noticed a faint glimmer among the reeds. It was a thread of light, thin as a silver thread, dancing just above the water's surface. Her heart quickened. She followed the shimmer, her ribbons fluttering behind her like a rainbow trail.\n\nWhen she reached the glade, the world fell silent. The trees leaned close, their leaves whispering in a language Mira could almost understand. In the center of the clearing stood a stone door, old and carved with symbols Mira had never seen before. The door was ajar, and from within emerged a soft, warm glow that seemed to breathe.\n\nMira hesitated, then stepped forward. As she passed through the threshold, the world around her changed. She found herself in a place where the sky was a tapestry of swirling colors, where birds sang in harmonies that made the earth itself hum. The glade had become a portal to a realm where dreams and reality intertwined.\n\nThe air smelled like cinnamon and starlight. A gentle, unseen breeze guided her deeper into the unknown. And as Mira walked, she realized that the ribbons she had tied to every tree were no longer just ribbons; they were threads of possibility, each one leading to a different path in this luminous world.\n\nIn the distance, a figure approached—an old woman with silver hair that flowed like moonlight. She smiled at Mira and spoke in a voice that resonated with the very rhythm of the earth.\n\n\"Welcome, seeker of wonders,\" she said. \"You have crossed the threshold because you dared to wish, and your heart has shown that you are ready to listen. Here, in this place, every dream can take root. But remember, the greatest power lies not in the wish itself, but in the courage to follow where it leads.\"\n\nMira bowed, feeling a warmth spread through her chest. She looked back at the glade, at the stone door, and felt a rush of gratitude. She understood that the real adventure was not just the discovery of a hidden realm, but the belief that her own heart could shape the world.\n\nWith a heart full of wonder, she stepped into the glow, ready to weave her own story among the endless possibilities of the glade. And as she walked, the ribbons around her twirled, creating a luminous trail that would one day guide another curious soul, just as she had been guided.",
+        "tool_calls": [],
+        "reasoning": "User says \"Once upon a time\". Likely wants to continue a story? Could be a prompt to continue as a creative writing. We should respond with a continuation, maybe open-ended. Use a whimsical tone. Ensure engaging. Probably want to write a story starting with \"Once upon a time\". Let's produce a story with a twist maybe.\n\nWe can respond with a continuation: \"Once upon a time, in a village...\" etc. Let's do that."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "seed": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 71,
+    "total_tokens": 816,
+    "completion_tokens": 745
+  }
+}
